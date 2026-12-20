@@ -103,21 +103,42 @@
             <div><span class="step-dot"></span><strong>Previsión</strong><small>Liquidez y control</small></div>
           </div>
         </article>
-        <div class="secondary-grid">
-          <article class="project-card">
-            <div class="card-icon" aria-hidden="true"><span class="payslip-icon"><i></i><i></i><i></i></span></div>
-            <div class="eyebrow">Gestión de personal</div>
-            <h3>Automatización de nóminas</h3>
-            <p>Optimización del circuito mensual de nóminas: tratamiento documental, extracción de información y preparación de los datos para su gestión contable y bancaria. Reducción aproximada del tiempo de procesamiento mensual de 120 a 20 minutos.</p>
+        <article class="feature payroll-feature" id="nominas">
+          <div class="payroll-media">
+            <div class="feature-media">
+              <video controls playsinline preload="none" poster="assets/nominas-portada.webp" aria-label="Vídeo demostrativo de automatización de nóminas y recursos humanos">
+                <source src="assets/nominas-demo.mp4" type="video/mp4">
+                Tu navegador no permite reproducir este vídeo. <a href="assets/nominas-demo.mp4">Abrir el vídeo MP4</a>.
+              </video>
+              <div class="media-caption"><span><span class="play-icon" aria-hidden="true">▶</span> Demostración funcional · 1 min 38 s</span><span>Sin audio, con textos</span></div>
+            </div>
             <div class="project-visual payroll-visual" aria-label="Comparativa del tiempo aproximado de procesamiento mensual: antes, 120 minutos; después, 20 minutos">
               <div class="visual-title"><strong>Tiempo de procesamiento mensual</strong><span>−83 % aprox.</span></div>
               <div class="time-row"><span>Antes</span><div class="bar-track"><div class="time-bar before"></div></div><strong>120 min</strong></div>
               <div class="time-row"><span>Después</span><div class="bar-track"><div class="time-bar after"></div></div><strong>20 min</strong></div>
-              <small>Estimación: 100 minutos menos por ciclo mensual.</small>
+              <small>Estimación según la experiencia de uso: 100 minutos menos por ciclo mensual.</small>
             </div>
-            <div class="mini-flow"><span>PDF conjunto</span><span>Individualización</span><span>Asiento y remesa SEPA</span></div>
-            <div class="tags"><span>Python</span><span>PDF</span><span>SEPA</span></div>
-          </article>
+          </div>
+          <div class="feature-copy">
+            <span class="eyebrow">Gestión de personal</span>
+            <h3>Automatización integral de nóminas y recursos humanos</h3>
+            <p>Del PDF mensual remitido por la asesoría a la contabilidad y el pago bancario. La aplicación reduce la impresión, separación y mecanización manual de datos en Excel, centralizando el tratamiento de nóminas ya confeccionadas.</p>
+            <ul class="check-list">
+              <li>Importación e individualización de nóminas desde un PDF conjunto.</li>
+              <li>Resumen mensual y exportación del fichero contable SMART.TXT.</li>
+              <li>Preparación de remesas bancarias SEPA en XML.</li>
+              <li>Planificación de turnos, gestión de ausencias y archivo documental por empleado.</li>
+            </ul>
+            <div class="tags"><span>Python</span><span>Django</span><span>PDF</span><span>Contabilidad</span><span>SEPA</span></div>
+          </div>
+          <div class="workflow">
+            <div><span class="step-dot"></span><strong>Entrada</strong><small>PDF de la asesoría</small></div>
+            <div><span class="step-dot"></span><strong>Procesamiento</strong><small>Individualización y revisión</small></div>
+            <div><span class="step-dot"></span><strong>Contabilidad</strong><small>Exportación del asiento</small></div>
+            <div><span class="step-dot"></span><strong>Pago</strong><small>Remesa bancaria SEPA</small></div>
+          </div>
+        </article>
+        <div class="secondary-grid fiscal-only">
           <article class="project-card">
             <div class="card-icon" aria-hidden="true"><span class="mail-icon"></span></div>
             <div class="eyebrow">Control fiscal</div>

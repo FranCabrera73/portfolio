@@ -29,3 +29,15 @@
 .fiscal-visual{margin-bottom:18px}
 @media(max-width:760px){.hero-copy h1{font-size:clamp(2.5rem,8vw,3.8rem)}.hero-copy h1 em{margin-top:12px}.project-visual{padding:13px}}
 @media(max-width:370px){.hero-copy h1{font-size:2.25rem}.time-row{grid-template-columns:57px minmax(0,1fr) 58px;gap:6px}}
+
+/* Segunda demostración: nóminas y recursos humanos */
+.payroll-feature{margin-top:22px}
+.payroll-media{min-width:0;align-self:start}
+.payroll-media .payroll-visual{margin-top:16px}
+.payroll-feature .feature-copy{align-self:start}
+.fiscal-only{grid-template-columns:1fr}
+.fiscal-only .project-card{display:grid;grid-template-columns:1fr 1fr;column-gap:30px;align-items:start}
+.fiscal-only .card-icon,.fiscal-only .eyebrow,.fiscal-only h3,.fiscal-only p,.fiscal-only .tags{grid-column:1}
+.fiscal-only .fiscal-visual{grid-column:2;grid-row:1/6;margin-top:0;align-self:center}
+.fiscal-only .tags{margin-top:18px}
+@media(max-width:760px){.payroll-media{order:0}.fiscal-only .project-card{display:flex}.fiscal-only .fiscal-visual{margin-top:22px}}
